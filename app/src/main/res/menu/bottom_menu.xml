@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_furniture" android:title="Мебель" android:icon="@android:drawable/ic_menu_view"/>
+    <item android:id="@+id/nav_suppliers" android:title="Поставщики" android:icon="@android:drawable/ic_menu_search"/>
+    <item android:id="@+id/nav_clients" android:title="Клиенты" android:icon="@android:drawable/ic_menu_myplaces"/>
+</menu>
